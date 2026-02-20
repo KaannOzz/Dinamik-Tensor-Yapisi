@@ -39,18 +39,13 @@ q: Kuantize edilmiş değer (Int8)
 🛠 Kurulum ve Derleme
 Bu proje herhangi bir harici kütüphane gerektirmez, sadece standart C derleyicisi (GCC, Clang vb.) yeterlidir.
 
-1. Projeyi Klonlayın
-Bash
-
-git clone https://github.com/kullaniciadi/tinyml-quantization-c.git
-cd tinyml-quantization-c
-2. Derleme (GCC ile)
+1. Derleme (GCC ile)
 Matematik kütüphanesini bağlamak için -lm bayrağını kullanmayı unutmayın.
 
 Bash
 
 gcc main.c -o tensor_demo -lm
-3. Çalıştırma
+2. Çalıştırma
 Bash
 
 ./tensor_demo
